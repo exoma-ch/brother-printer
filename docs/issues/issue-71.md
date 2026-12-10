@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-10-06T10:19:23Z
-updated: 2026-12-09T13:42:39Z
+updated: 2026-12-10T02:48:42Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/exoma-ch/brother-printer/issues/71
@@ -13,28 +13,18 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-09T13:58:44.452Z
+synced: 2026-12-10T16:11:52.147Z
 ---
 
 # [Issue 71]: [Dependency Dashboard](https://github.com/exoma-ch/brother-printer/issues/71)
 
 This issue lists Renovate updates and detected dependencies. Read the [Dependency Dashboard](https://docs.renovatebot.com/key-concepts/dashboard/) docs to learn more.<br>[View this repository on the Mend.io Web Portal](https://developer.mend.io/github/exoma-ch/brother-printer).
 
-
----
-
-> [!WARNING]
-> Renovate failed to look up the following dependencies: `Failed to look up pypi package pillow: no-result`.
-> 
-> Files affected: `packages/brother_ptouch_driver/pyproject.toml`, `packages/brother_ptouch_label/pyproject.toml`, `pyproject.toml`
-
----
-
-
 ## Open
 
 The following updates have all been created. To force a retry/rebase of any, click on a checkbox below.
 
+ - [ ] <!-- rebase-branch=renovate/pypi-pillow-vulnerability -->[build(pip): update dependency pillow to v13 [security]](../pull/76)
  - [ ] <!-- rebase-branch=renovate/pin-dependencies -->[build(pip): pin dependencies](../pull/73) (`click`, `hatchling`, `pytest`, `pytest-cov`, `pyusb`, `rich`)
  - [ ] <!-- rebase-branch=renovate/ubuntu-26.x -->[ci(actions): update dependency ubuntu to v26](../pull/74)
  - [ ] <!-- rebase-branch=renovate/lock-file-maintenance -->[build(pip): lock file maintenance](../pull/75)
@@ -73,7 +63,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
 <details><summary>packages/brother_ptouch_driver/pyproject.toml (3)</summary>
 
  - `click >=8.1` → [Updates: `==8.4.1`]
- - `pillow >=10.1`
+ - `pillow >=10.1` → [Updates: `lock file @ 13.0.0`]
  - `pyusb >=1.2` → [Updates: `==1.3.1`]
 
 </details>
@@ -81,7 +71,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
 <details><summary>packages/brother_ptouch_label/pyproject.toml (2)</summary>
 
  - `click >=8.1` → [Updates: `==8.4.1`]
- - `pillow >=10.1`
+ - `pillow >=10.1` → [Updates: `lock file @ 13.0.0`]
 
 </details>
 
@@ -91,7 +81,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
  - `pytest >=8.0` → [Updates: `==9.0.3`]
  - `pytest-cov >=4.0` → [Updates: `==7.1.0`]
  - `rich >=13.0.0` → [Updates: `==15.0.0`]
- - `pillow lock file @ 12.3.0`
+ - `pillow lock file @ 12.3.0` → [Updates: `lock file @ 13.0.0`]
 
 </details>
 
