@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-10-06T10:19:23Z
-updated: 2026-12-10T02:48:42Z
+updated: 2026-12-22T23:53:07Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/exoma-ch/brother-printer/issues/71
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-10T16:11:52.147Z
+synced: 2026-12-23T08:05:38.879Z
 ---
 
 # [Issue 71]: [Dependency Dashboard](https://github.com/exoma-ch/brother-printer/issues/71)
@@ -91,5 +91,9 @@ The following updates have all been created. To force a retry/rebase of any, cli
 ---
 
 - [ ] <!-- manual job -->Check this box to trigger a request for Renovate to run again on this repository
-
+> [!IMPORTANT]
+Mend-hosted Renovate will be moving to a proxy for Maven Central in early 2027.
+>
+>Learn more [about why we're making the change, and the dates we're currently targeting in the announcement thread](https://redirect.github.com/renovatebot/renovate/discussions/48599).
+<hr>
 
